@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ku-visual-hub-v1.34.6-my7f9mzy';
+const CACHE_NAME = 'ku-visual-hub-v1.34.7-my7fp51n';
 
 const ASSETS_TO_CACHE = [
   './',
